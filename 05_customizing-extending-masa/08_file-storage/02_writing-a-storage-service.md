@@ -145,7 +145,7 @@ component
 		throw(type="NotImplemented", message="getBaseUrl");
 	}
 
-	public boolean function streamToResponse(required string path, string method="inline") {
+	public boolean function streamToResponse(required string path, string method="inline", string filename="", string mimeType="", any lastModified="") {
 		throw(type="NotImplemented", message="streamToResponse");
 	}
 

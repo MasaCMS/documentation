@@ -215,10 +215,24 @@ After storing the file, remove the local file at `localPath`. The local storage 
 ### streamToResponse
 
 ```cfscript
-boolean function streamToResponse(required string path, string method="inline")
+boolean function streamToResponse(
+	required string path,
+	string method="inline",
+	string filename="",
+	string mimeType="",
+	any lastModified=""
+)
 ```
 
 Writes a file to the current HTTP response, with the right `Content-Type`, `Content-Length` and `Content-Disposition` headers. `method` is `inline` or `attachment`, and sets the `Content-Disposition`.
+
+When Masa CMS serves a file attached to content, it passes the file's details:
+
+- `filename`: the name of the download in the `Content-Disposition` header. The stored object is named after the file's ID, so use this name when it is set.
+- `mimeType`: the `Content-Type`.
+- `lastModified`: the date for the `Last-Modified` header. Answer a request with a later `If-Modified-Since` with a `304 Not Modified`.
+
+When an argument is empty, use the stored object's own name, type or modification date.
 
 Returns `true` if the file was sent. Returns `false` if the file doesn't exist. Masa CMS then tries `resolveToLocal()`, and returns a 404 if that fails too. See [Serving files](/customizing-extending-masa/file-storage/how-file-storage-works/#serving-files).
 
