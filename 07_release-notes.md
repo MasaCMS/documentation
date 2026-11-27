@@ -15,6 +15,300 @@ permalink: /release-notes/
 - TOC
 {:toc}
 
+## 8.0.0-alpha.5
+
+{: .warning }
+This is an alpha release. It is not intended for production use. Breaking changes are expected.
+
+### Overview
+{: .no_toc }
+
+This release brings the 8.0 alpha line up to date with the security fixes shipped in Masa CMS 7.6.3. It contains some additional features on top of 8.0.0-alpha.4.
+
+### Security Vulnerability Fix
+{: .no_toc }
+
+#### What was the issue ?
+{: .no_toc }
+
+The multiple critical and high vulnerabilities fixed in Masa CMS 7.6.3 also affected the 8.0.0-alpha.4 codebase.
+
+#### What is fixed ?
+{: .no_toc }
+
+* The vulnerabilities fixed in 7.6.3 have been merged into the 8.0 alpha line.
+
+#### What versions are affected?
+{: .no_toc }
+
+Masa CMS 8.0.0-alpha.4 is affected.
+
+#### What should you upgrade ?
+{: .no_toc }
+
+* If you're evaluating Masa CMS 8.0.0-alpha.4, you should upgrade to 8.0.0-alpha.5.
+
+## What's Changed
+{: .no_toc }
+
+* Server-Side Request Forgery
+* Unauthenticated Remote Code Execution
+* Unauthenticated SSRF
+* Fix file browser list view actions menu position by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#488](https://github.com/MasaCMS/MasaCMS/pull/488)
+* Refresh plugin mappings on Lucee after rebuilding them by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#486](https://github.com/MasaCMS/MasaCMS/pull/486)
+* Bind primarykey param in beanORM.save() update by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#485](https://github.com/MasaCMS/MasaCMS/pull/485)
+* Pass remoteip to reCAPTCHA verifyResponse by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#484](https://github.com/MasaCMS/MasaCMS/pull/484)
+* Fix bundle restore NUL stripping on Adobe ColdFusion by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#490](https://github.com/MasaCMS/MasaCMS/pull/490)
+* Report missing server bundle path on site deploy by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#492](https://github.com/MasaCMS/MasaCMS/pull/492)
+* Fix CSRF check for site bundles with plugins selected by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#493](https://github.com/MasaCMS/MasaCMS/pull/493)
+* Feature/remember me selector validator tokens by [@plimpens](https://github.com/plimpens) in [#470](https://github.com/MasaCMS/MasaCMS/pull/470)
+* Fix cfhttp result handling on ACF (#464) by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#495](https://github.com/MasaCMS/MasaCMS/pull/495)
+* Include plugin files in bundles again by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#494](https://github.com/MasaCMS/MasaCMS/pull/494)
+* Feature/file storage service by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#496](https://github.com/MasaCMS/MasaCMS/pull/496)
+* Fix first-run failure of ckeditorQuickUpload spec (cfhttp bot user agent) by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#497](https://github.com/MasaCMS/MasaCMS/pull/497)
+* Generate secure tokens without SecureRandom.generateSeed() by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#498](https://github.com/MasaCMS/MasaCMS/pull/498)
+* Guard against ACF's newline in string fileWrite() calls by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#499](https://github.com/MasaCMS/MasaCMS/pull/499)
+* Enable the filebrowser path-traversal spec for all image methods by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#500](https://github.com/MasaCMS/MasaCMS/pull/500)
+* Open the temp file with the charset in fileWriter.writeFile() by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#501](https://github.com/MasaCMS/MasaCMS/pull/501)
+* Make the HTTP self-call specs work on BoxLang by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#502](https://github.com/MasaCMS/MasaCMS/pull/502)
+* Make image resizing and cropping work on BoxLang by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#503](https://github.com/MasaCMS/MasaCMS/pull/503)
+* Find an open file's path on BoxLang in fileWriter.writeFile() by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#504](https://github.com/MasaCMS/MasaCMS/pull/504)
+* Backdate the cache file in deleteCustomImageCache specs by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#505](https://github.com/MasaCMS/MasaCMS/pull/505)
+* Check addFolder()'s collision result without notToBe(true) by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#506](https://github.com/MasaCMS/MasaCMS/pull/506)
+* Upgrade TestBox to 7.2.2 and tidy the test runner by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#507](https://github.com/MasaCMS/MasaCMS/pull/507)
+* Fix query error in settingsBean by [@jeroenweareorangeeu](https://github.com/jeroenweareorangeeu) in [#509](https://github.com/MasaCMS/MasaCMS/pull/509)
+* Remove unused static() function from MasaScope.cfc by [@jeroenweareorangeeu](https://github.com/jeroenweareorangeeu) in [#508](https://github.com/MasaCMS/MasaCMS/pull/508)
+* Remove unused addToGroup function from cUsers by [@plimpens](https://github.com/plimpens) in [#510](https://github.com/MasaCMS/MasaCMS/pull/510)
+* Recognise BoxLang upload temp files in fileManager by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#511](https://github.com/MasaCMS/MasaCMS/pull/511)
+* Feature/masa 468 boxlang forms by [@plimpens](https://github.com/plimpens) in [#513](https://github.com/MasaCMS/MasaCMS/pull/513)
+* Call inspectTemplates() only on Lucee by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#512](https://github.com/MasaCMS/MasaCMS/pull/512)
+* Pass the full plugin path when renaming a plugin folder by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#514](https://github.com/MasaCMS/MasaCMS/pull/514)
+* MASA-472: Save content permissions on BoxLang by [@plimpens](https://github.com/plimpens) in [#515](https://github.com/MasaCMS/MasaCMS/pull/515)
+* Feature/bundle nested theme copy by [@plimpens](https://github.com/plimpens) in [#517](https://github.com/MasaCMS/MasaCMS/pull/517)
+* Remove the unused cflogin loginStorage setting by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#518](https://github.com/MasaCMS/MasaCMS/pull/518)
+* Return 404 for a missing template with only slashes as path_info by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#516](https://github.com/MasaCMS/MasaCMS/pull/516)
+* Compare calendar dates without Fix() on BoxLang by [@plimpens](https://github.com/plimpens) in [#519](https://github.com/MasaCMS/MasaCMS/pull/519)
+* Rebuild sitefiles.zip to add the global theme by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#520](https://github.com/MasaCMS/MasaCMS/pull/520)
+* Check that site bundles leave assets and cache out by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#521](https://github.com/MasaCMS/MasaCMS/pull/521)
+* MASA-474: Test the email settings with Jakarta Mail on BoxLang by [@plimpens](https://github.com/plimpens) in [#522](https://github.com/MasaCMS/MasaCMS/pull/522)
+* Store form attachments on BoxLang by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#523](https://github.com/MasaCMS/MasaCMS/pull/523)
+* MASA-481: Keep the redirect status for a missing template on Lucee by [@plimpens](https://github.com/plimpens) in [#524](https://github.com/MasaCMS/MasaCMS/pull/524)
+* Serve text files from streamFile() on BoxLang by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#525](https://github.com/MasaCMS/MasaCMS/pull/525)
+* MASA-459: Keep bracket keys literal on Lucee 8 by [@plimpens](https://github.com/plimpens) in [#526](https://github.com/MasaCMS/MasaCMS/pull/526)
+* Give contentNavBean specs a siteID so ACF doesn't overflow the stack by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#527](https://github.com/MasaCMS/MasaCMS/pull/527)
+
+**Full Changelog**: [8.0.0-alpha.4...8.0.0-alpha.5](https://github.com/MasaCMS/MasaCMS/compare/8.0.0-alpha.4...8.0.0-alpha.5)
+
+
+## 7.6.3
+
+## Security Vulnerability Fix
+{: .no_toc }
+
+### What was the issue ?
+{: .no_toc }
+
+We've been informed multiple critical and high vulnerabilities in Masa CMS.
+
+### What is fixed ?
+{: .no_toc }
+
+* The mentioned vulnerabilities have been fixed.
+* Pass remoteip to reCAPTCHA verifyResponse by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#484](https://github.com/MasaCMS/MasaCMS/pull/484)
+* Fix CSRF check for site bundles with plugins selected by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#493](https://github.com/MasaCMS/MasaCMS/pull/493)
+* Include plugin files in bundles again by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#494](https://github.com/MasaCMS/MasaCMS/pull/494)
+* Give contentNavBean specs a siteID so ACF doesn't overflow the stack by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#527](https://github.com/MasaCMS/MasaCMS/pull/527)
+
+### What versions are affected?
+{: .no_toc }
+
+Masa CMS versions 7.2, 7.3, 7.4, 7.5 and 7.6 are affected.
+
+### What should you upgrade ?
+{: .no_toc }
+
+* If you’re on Masa CMS 7.6, you should update to version 7.6.3 immediately. This can be done by using the “Update Masa CMS Core” option in the menu of the Masa CMS Administrator or by applying a manual update.
+* If you’re on Masa CMS 7.5, you should update to version 7.5.8 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.4, you should update to version 7.4.15 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.3, you should update to version 7.3.20 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.2, you should update to version 7.2.15 immediately. This can be done by applying a manual update.
+
+If an immediate upgrade is not possible, review the workarounds in the security advisories.
+
+## What's Changed
+{: .no_toc }
+
+* Server-Side Request Forgery
+* Unauthenticated Remote Code Execution
+* Unauthenticated SSRF
+
+**Full Changelog**: [7.6.2...7.6.3](https://github.com/MasaCMS/MasaCMS/compare/7.6.2...7.6.3)
+
+
+## 7.5.8
+
+## Security Vulnerability Fix
+{: .no_toc }
+
+### What was the issue ?
+{: .no_toc }
+
+We've been informed multiple critical and high vulnerabilities in Masa CMS.
+
+### What is fixed ?
+{: .no_toc }
+
+* The mentioned vulnerabilities have been fixed.
+
+### What versions are affected?
+{: .no_toc }
+
+Masa CMS versions 7.2, 7.3, 7.4, 7.5 and 7.6 are affected.
+
+### What should you upgrade ?
+{: .no_toc }
+
+* If you’re on Masa CMS 7.6, you should update to version 7.6.3 immediately. This can be done by using the “Update Masa CMS Core” option in the menu of the Masa CMS Administrator or by applying a manual update.
+* If you’re on Masa CMS 7.5, you should update to version 7.5.8 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.4, you should update to version 7.4.15 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.3, you should update to version 7.3.20 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.2, you should update to version 7.2.15 immediately. This can be done by applying a manual update.
+
+If an immediate upgrade is not possible, review the workarounds in the security advisories.
+
+## What's Changed
+{: .no_toc }
+
+* Server-Side Request Forgery
+* Unauthenticated Remote Code Execution
+* Unauthenticated SSRF
+
+**Full Changelog**: [7.5.7...7.5.8](https://github.com/MasaCMS/MasaCMS/compare/7.5.7...7.5.8)
+
+
+## 7.4.15
+
+## Security Vulnerability Fix
+{: .no_toc }
+
+### What was the issue ?
+{: .no_toc }
+
+We've been informed multiple critical and high vulnerabilities in Masa CMS.
+
+### What is fixed ?
+{: .no_toc }
+
+* The mentioned vulnerabilities have been fixed.
+
+### What versions are affected?
+{: .no_toc }
+
+Masa CMS versions 7.2, 7.3, 7.4, 7.5 and 7.6 are affected.
+
+### What should you upgrade ?
+{: .no_toc }
+
+* If you’re on Masa CMS 7.6, you should update to version 7.6.3 immediately. This can be done by using the “Update Masa CMS Core” option in the menu of the Masa CMS Administrator or by applying a manual update.
+* If you’re on Masa CMS 7.5, you should update to version 7.5.8 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.4, you should update to version 7.4.15 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.3, you should update to version 7.3.20 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.2, you should update to version 7.2.15 immediately. This can be done by applying a manual update.
+
+If an immediate upgrade is not possible, review the workarounds in the security advisories.
+
+## What's Changed
+{: .no_toc }
+
+* Server-Side Request Forgery
+* Unauthenticated Remote Code Execution
+* Unauthenticated SSRF
+
+**Full Changelog**: [7.4.14...7.4.15](https://github.com/MasaCMS/MasaCMS/compare/7.4.14...7.4.15)
+
+
+## 7.3.20
+
+## Security Vulnerability Fix
+{: .no_toc }
+
+### What was the issue ?
+{: .no_toc }
+
+We've been informed multiple critical and high vulnerabilities in Masa CMS.
+
+### What is fixed ?
+{: .no_toc }
+
+* The mentioned vulnerabilities have been fixed.
+
+### What versions are affected?
+{: .no_toc }
+
+Masa CMS versions 7.2, 7.3, 7.4, 7.5 and 7.6 are affected.
+
+### What should you upgrade ?
+{: .no_toc }
+
+* If you’re on Masa CMS 7.6, you should update to version 7.6.3 immediately. This can be done by using the “Update Masa CMS Core” option in the menu of the Masa CMS Administrator or by applying a manual update.
+* If you’re on Masa CMS 7.5, you should update to version 7.5.8 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.4, you should update to version 7.4.15 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.3, you should update to version 7.3.20 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.2, you should update to version 7.2.15 immediately. This can be done by applying a manual update.
+
+If an immediate upgrade is not possible, review the workarounds in the security advisories.
+
+## What's Changed
+{: .no_toc }
+
+* Server-Side Request Forgery
+* Unauthenticated Remote Code Execution
+* Unauthenticated SSRF
+
+**Full Changelog**: [7.3.19...7.3.20](https://github.com/MasaCMS/MasaCMS/compare/7.3.19...7.3.20)
+
+
+## 7.2.15
+
+## Security Vulnerability Fix
+{: .no_toc }
+
+### What was the issue ?
+{: .no_toc }
+
+We've been informed multiple critical and high vulnerabilities in Masa CMS.
+
+### What is fixed ?
+{: .no_toc }
+
+* The mentioned vulnerabilities have been fixed.
+
+### What versions are affected?
+{: .no_toc }
+
+Masa CMS versions 7.2, 7.3, 7.4, 7.5 and 7.6 are affected.
+
+### What should you upgrade ?
+{: .no_toc }
+
+* If you’re on Masa CMS 7.6, you should update to version 7.6.3 immediately. This can be done by using the “Update Masa CMS Core” option in the menu of the Masa CMS Administrator or by applying a manual update.
+* If you’re on Masa CMS 7.5, you should update to version 7.5.8 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.4, you should update to version 7.4.15 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.3, you should update to version 7.3.20 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.2, you should update to version 7.2.15 immediately. This can be done by applying a manual update.
+
+If an immediate upgrade is not possible, review the workarounds in the security advisories.
+
+## What's Changed
+{: .no_toc }
+
+* Server-Side Request Forgery
+* Unauthenticated Remote Code Execution
+* Unauthenticated SSRF
+
+**Full Changelog**: [7.2.14...7.2.15](https://github.com/MasaCMS/MasaCMS/compare/7.2.14...7.2.15)
+
+
 ## 8.0.0-alpha.4
 
 {: .warning }
@@ -561,10 +855,10 @@ Full Changelog: [8.0.0-alpha.1...8.0.0-alpha.2](https://github.com/MasaCMS/MasaC
 {: .no_toc }
 
 * Set correct oderNo when inserting content with topOrBottom set to "bottom" by @boris-schwarz in [#415](https://github.com/MasaCMS/MasaCMS/pull/415)
-* 449 content type templates from global modules are never found settingsbeancfc property typo by @guustnieuwenhuis in [#450](https://github.com/MasaCMS/MasaCMS/pull/450)
-* Shared file pool urls generate incorrect paths causing 404 errors by @guustnieuwenhuis in [#452](https://github.com/MasaCMS/MasaCMS/pull/452)
+* 449 content type templates from global modules are never found settingsbeancfc property typo by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#450](https://github.com/MasaCMS/MasaCMS/pull/450)
+* Shared file pool urls generate incorrect paths causing 404 errors by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#452](https://github.com/MasaCMS/MasaCMS/pull/452)
 * Enhance sanitizeHref function to improve security and handle edge cases for URL sanitization
-* Additional tests for sanitizehref by @guustnieuwenhuis in [#453](https://github.com/MasaCMS/MasaCMS/pull/453)
+* Additional tests for sanitizehref by [@guustnieuwenhuis](https://github.com/guustnieuwenhuis) in [#453](https://github.com/MasaCMS/MasaCMS/pull/453)
 
 Thank you [@jindalvinay](https://github.com/jindalvinay) and [@lbojko81](https://github.com/lbojko81) for your help with the bug fixes.
 
