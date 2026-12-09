@@ -25,7 +25,7 @@ public any function onEvent(m) {
 }
 ```
 
-Inside the function, the [Masa Scope](front-end-layout-manager/m-tag/masa-scope/) is available as a argument.
+Inside the function, the [Masa Scope](/customizing-extending-masa/m-tag/) is available as a argument.
 
 ## Event hook naming
 

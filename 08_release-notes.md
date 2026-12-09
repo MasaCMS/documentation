@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Release notes
-nav_order: 7
+nav_order: 9
 last_modified_date: 08-12-2025 10:00
 permalink: /release-notes/
 ---
@@ -2153,7 +2153,7 @@ If you’re on Masa CMS 7.3, you should update to version 7.3.4 immediately. Thi
 * New [File Browser](/content/managing-content/filebrowser/)
 * File Browser enabled by default
 * Introducing a [deprecation warnings module](/deprecations/deprecation_warnings/)
-* Introducing the [Masa Scope](/front-end-layout-manager/m-tag/masa-scope/)
+* Introducing the [Masa Scope](/customizing-extending-masa/m-tag/)
 * ORM Assembler is now in BETA
 * Changed the default theme to [MasaBootstrap5](https://github.com/MasaCMS/MasaBootstrap5)
 
