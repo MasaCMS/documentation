@@ -21,7 +21,7 @@
 title: Masa CMS Documentation
 tagline: Documentation site for Masa CMS
 description: Masa CMS is an Enterprise Content Management platform based on open source technology. Masa CMS allows you, quickly and efficiently, to deliver personalised internet and intranet sites and mobile applications. It allows for easy deployment on your infrastructure of choice (AWS, Azure, own hardware). MASA CMS is ideally suited to organisations looking to be compliant with privacy laws such as GDPR.
-url: docs.masacms.com
+url: https://docs.masacms.com
 
 twitter_username: masacms
 github_username:  masacms
@@ -114,6 +114,9 @@ callouts:
   danger:
     title: Warning
     color: red
+  screenshot:
+    title: Screenshot placeholder
+    color: red
 
 # External navigation links
 nav_external_links:
@@ -125,8 +128,8 @@ nav_external_links:
     hide_icon: false # set to true to hide the external link icon - defaults to false
 
 
-#plugins:
-#  - jekyll-feed
+plugins:
+  - jekyll-redirect-from
 
 # Exclude from processing.
 # The following items will not be processed, by default.
