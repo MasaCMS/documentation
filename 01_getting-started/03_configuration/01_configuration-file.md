@@ -748,6 +748,17 @@ New in 7.6.1
   <dd>Disables the Masa CMS Admin on this server. Requests to the admin directory are handled as a regular front-end request for that path, which normally results in a 404 page. The front-end editing tools, which rely on the admin, are not available either. Useful for public-facing servers in a cluster where content is managed on a separate authoring server. Masa CMS must be reloaded for this change to take effect.</dd>
 </dl>
 
+#### donottrackagents
+
+<dl>
+  <dt>Type</dt>
+  <dd>string</dd>
+  <dt>Default</dt>
+  <dd><code>empty string</code></dd>
+  <dt>Description</dt>
+  <dd>Comma-delimited list of user agents that don't get a full session. When a request's user agent contains one of the values (case-insensitive), its session expires after 2 seconds instead of after <a href="#sessiontimeout">sessiontimeout</a> minutes. Masa CMS already does this for requests without a user agent and for common bots, crawlers and feed readers; use this setting to add others, such as a load balancer's or monitoring service's health checks, so their requests don't fill the server's memory with sessions. Example: <code>donottrackagents=ELB-HealthChecker,UptimeRobot</code></dd>
+</dl>
+
 #### editablecomments
 <dl>
   <dt>Type</dt>
