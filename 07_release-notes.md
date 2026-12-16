@@ -2,7 +2,7 @@
 layout: default
 title: Release notes
 nav_order: 7
-last_modified_date: 08-12-2025 10:00
+last_modified_date: 10-12-2026 10:00
 permalink: /release-notes/
 ---
 
@@ -14,6 +14,256 @@ permalink: /release-notes/
 
 - TOC
 {:toc}
+
+## 8.0.0-alpha.6
+
+{: .warning }
+This is an alpha release. It is not intended for production use. Breaking changes are expected.
+
+### Overview
+{: .no_toc }
+
+This release brings the 8.0 alpha line up to date with the security fixes shipped in Masa CMS 7.6.4. It contains some additional features on top of 8.0.0-alpha.5.
+
+### Security Vulnerability Fix
+{: .no_toc }
+
+#### What was the issue ?
+{: .no_toc }
+
+The multiple critical vulnerabilities fixed in Masa CMS 7.6.4 also affected the 8.0.0-alpha.5 codebase.
+
+#### What is fixed ?
+{: .no_toc }
+
+* The vulnerabilities fixed in 7.6.4 have been merged into the 8.0 alpha line.
+* Fixed issue in MSSQL and PostgreSQL install scripts
+
+#### What versions are affected?
+{: .no_toc }
+
+Masa CMS 8.0.0-alpha.5 is affected.
+
+#### What should you upgrade ?
+{: .no_toc }
+
+* If you're evaluating Masa CMS 8.0.0-alpha.5, you should upgrade to 8.0.0-alpha.6.
+
+## What's Changed
+{: .no_toc }
+
+* Unauthenticated Authentication Bypass
+* Unauthenticated External Control of Configuration
+* Unauthenticated Mass Assignment
+
+**Full Changelog**: [8.0.0-alpha.5...8.0.0-alpha.6](https://github.com/MasaCMS/MasaCMS/compare/8.0.0-alpha.5...8.0.0-alpha.6)
+
+
+## 7.6.4
+
+## Security Vulnerability Fix
+{: .no_toc }
+
+### What was the issue ?
+{: .no_toc }
+
+We've been informed multiple critical vulnerabilities in Masa CMS.
+
+### What is fixed ?
+{: .no_toc }
+
+* The mentioned vulnerabilities have been fixed.
+* Fixed issue in MSSQL and PostgreSQL install scripts
+
+### What versions are affected?
+{: .no_toc }
+
+Masa CMS versions 7.2, 7.3, 7.4, 7.5 and 7.6 are affected.
+
+### What should you upgrade ?
+{: .no_toc }
+
+* If you’re on Masa CMS 7.6, you should update to version 7.6.4 immediately. This can be done by using the “Update Masa CMS Core” option in the menu of the Masa CMS Administrator or by applying a manual update.
+* If you’re on Masa CMS 7.5, you should update to version 7.5.9 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.4, you should update to version 7.4.16 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.3, you should update to version 7.3.21 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.2, you should update to version 7.2.16 immediately. This can be done by applying a manual update.
+
+If an immediate upgrade is not possible, review the workarounds in the security advisories.
+
+## What's Changed
+{: .no_toc }
+
+* Unauthenticated Authentication Bypass
+* Unauthenticated External Control of Configuration
+* Unauthenticated Mass Assignment
+
+**Full Changelog**: [7.6.3...7.6.4](https://github.com/MasaCMS/MasaCMS/compare/7.6.3...7.6.4)
+
+
+## 7.5.9
+
+## Security Vulnerability Fix
+{: .no_toc }
+
+### What was the issue ?
+{: .no_toc }
+
+We've been informed multiple critical vulnerabilities in Masa CMS.
+
+### What is fixed ?
+{: .no_toc }
+
+* The mentioned vulnerabilities have been fixed.
+
+### What versions are affected?
+{: .no_toc }
+
+Masa CMS versions 7.2, 7.3, 7.4, 7.5 and 7.6 are affected.
+
+### What should you upgrade ?
+{: .no_toc }
+
+* If you’re on Masa CMS 7.6, you should update to version 7.6.4 immediately. This can be done by using the “Update Masa CMS Core” option in the menu of the Masa CMS Administrator or by applying a manual update.
+* If you’re on Masa CMS 7.5, you should update to version 7.5.9 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.4, you should update to version 7.4.16 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.3, you should update to version 7.3.21 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.2, you should update to version 7.2.16 immediately. This can be done by applying a manual update.
+
+If an immediate upgrade is not possible, review the workarounds in the security advisories.
+
+## What's Changed
+{: .no_toc }
+
+* Unauthenticated Authentication Bypass
+* Unauthenticated External Control of Configuration
+* Unauthenticated Mass Assignment
+
+**Full Changelog**: [7.5.8...7.5.9](https://github.com/MasaCMS/MasaCMS/compare/7.5.8...7.5.9)
+
+
+## 7.4.16
+
+## Security Vulnerability Fix
+{: .no_toc }
+
+### What was the issue ?
+{: .no_toc }
+
+We've been informed multiple critical vulnerabilities in Masa CMS.
+
+### What is fixed ?
+{: .no_toc }
+
+* The mentioned vulnerabilities have been fixed.
+
+### What versions are affected?
+{: .no_toc }
+
+Masa CMS versions 7.2, 7.3, 7.4, 7.5 and 7.6 are affected.
+
+### What should you upgrade ?
+{: .no_toc }
+
+* If you’re on Masa CMS 7.6, you should update to version 7.6.4 immediately. This can be done by using the “Update Masa CMS Core” option in the menu of the Masa CMS Administrator or by applying a manual update.
+* If you’re on Masa CMS 7.5, you should update to version 7.5.9 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.4, you should update to version 7.4.16 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.3, you should update to version 7.3.21 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.2, you should update to version 7.2.16 immediately. This can be done by applying a manual update.
+
+If an immediate upgrade is not possible, review the workarounds in the security advisories.
+
+## What's Changed
+{: .no_toc }
+
+* Unauthenticated Authentication Bypass
+* Unauthenticated External Control of Configuration
+* Unauthenticated Mass Assignment
+
+**Full Changelog**: [7.4.15...7.4.16](https://github.com/MasaCMS/MasaCMS/compare/7.4.15...7.4.16)
+
+
+## 7.3.21
+
+## Security Vulnerability Fix
+{: .no_toc }
+
+### What was the issue ?
+{: .no_toc }
+
+We've been informed multiple critical vulnerabilities in Masa CMS.
+
+### What is fixed ?
+{: .no_toc }
+
+* The mentioned vulnerabilities have been fixed.
+
+### What versions are affected?
+{: .no_toc }
+
+Masa CMS versions 7.2, 7.3, 7.4, 7.5 and 7.6 are affected.
+
+### What should you upgrade ?
+{: .no_toc }
+
+* If you’re on Masa CMS 7.6, you should update to version 7.6.4 immediately. This can be done by using the “Update Masa CMS Core” option in the menu of the Masa CMS Administrator or by applying a manual update.
+* If you’re on Masa CMS 7.5, you should update to version 7.5.9 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.4, you should update to version 7.4.16 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.3, you should update to version 7.3.21 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.2, you should update to version 7.2.16 immediately. This can be done by applying a manual update.
+
+If an immediate upgrade is not possible, review the workarounds in the security advisories.
+
+## What's Changed
+{: .no_toc }
+
+* Unauthenticated Authentication Bypass
+* Unauthenticated External Control of Configuration
+* Unauthenticated Mass Assignment
+
+**Full Changelog**: [7.3.20...7.3.21](https://github.com/MasaCMS/MasaCMS/compare/7.3.20...7.3.21)
+
+
+## 7.2.16
+
+## Security Vulnerability Fix
+{: .no_toc }
+
+### What was the issue ?
+{: .no_toc }
+
+We've been informed multiple critical vulnerabilities in Masa CMS.
+
+### What is fixed ?
+{: .no_toc }
+
+* The mentioned vulnerabilities have been fixed.
+
+### What versions are affected?
+{: .no_toc }
+
+Masa CMS versions 7.2, 7.3, 7.4, 7.5 and 7.6 are affected.
+
+### What should you upgrade ?
+{: .no_toc }
+
+* If you’re on Masa CMS 7.6, you should update to version 7.6.4 immediately. This can be done by using the “Update Masa CMS Core” option in the menu of the Masa CMS Administrator or by applying a manual update.
+* If you’re on Masa CMS 7.5, you should update to version 7.5.9 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.4, you should update to version 7.4.16 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.3, you should update to version 7.3.21 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.2, you should update to version 7.2.16 immediately. This can be done by applying a manual update.
+
+If an immediate upgrade is not possible, review the workarounds in the security advisories.
+
+## What's Changed
+{: .no_toc }
+
+* Unauthenticated Authentication Bypass
+* Unauthenticated External Control of Configuration
+* Unauthenticated Mass Assignment
+
+**Full Changelog**: [7.2.15...7.2.16](https://github.com/MasaCMS/MasaCMS/compare/7.2.15...7.2.16)
+
 
 ## 8.0.0-alpha.5
 
@@ -1333,7 +1583,7 @@ We've been informed about a high vulnerability in Masa CMS.
 
 #### What is fixed ?
 {: .no_toc }
-The mentioned vulnerability has been fixed. 
+The mentioned vulnerability has been fixed.
 
 #### What versions are affected?
 {: .no_toc }
@@ -1359,7 +1609,7 @@ We've been informed about a high vulnerability in Masa CMS.
 
 #### What is fixed ?
 {: .no_toc }
-The mentioned vulnerability has been fixed. 
+The mentioned vulnerability has been fixed.
 
 #### What versions are affected?
 {: .no_toc }
@@ -1385,7 +1635,7 @@ We've been informed about a high vulnerability in Masa CMS.
 
 #### What is fixed ?
 {: .no_toc }
-The mentioned vulnerability has been fixed. 
+The mentioned vulnerability has been fixed.
 
 #### What versions are affected?
 {: .no_toc }
@@ -1406,7 +1656,7 @@ Full Changelog: [7.2.8...7.2.9](https://github.com/MasaCMS/MasaCMS/compare/7.2.8
 ### What's Changed
 {: .no_toc }
 
-- Fixed ACF Remote Functions for userBean.cfc by [@jeroenweareorangeeu](https://github.com/jeroenweareorangeeu) 
+- Fixed ACF Remote Functions for userBean.cfc by [@jeroenweareorangeeu](https://github.com/jeroenweareorangeeu)
 - Fixed ACF Remote Functions for filebrowser.cfc by [@jeroenweareorangeeu](https://github.com/jeroenweareorangeeu)
 - Fixed a very smal JS bug on an emai by [@jeroenweareorangeeu](https://github.com/jeroenweareorangeeu) in [#364](https://github.com/MasaCMS/MasaCMS/pull/364)
 - Use correct variable for deferred module by [@boris-schwarz](https://github.com/boris-schwarz) in [#382](https://github.com/MasaCMS/MasaCMS/pull/382)
