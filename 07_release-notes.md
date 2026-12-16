@@ -2,7 +2,7 @@
 layout: default
 title: Release notes
 nav_order: 7
-last_modified_date: 10-12-2026 10:00
+last_modified_date: 16-12-2026 16:00
 permalink: /release-notes/
 ---
 
@@ -14,6 +14,242 @@ permalink: /release-notes/
 
 - TOC
 {:toc}
+
+## 8.0.0-alpha.7
+
+{: .warning }
+This is an alpha release. It is not intended for production use. Breaking changes are expected.
+
+### Overview
+{: .no_toc }
+
+This release brings the 8.0 alpha line up to date with the security fixes shipped in Masa CMS 7.6.5. It contains some additional features on top of 8.0.0-alpha.6.
+
+### Security Vulnerability Fix
+{: .no_toc }
+
+#### What was the issue ?
+{: .no_toc }
+
+The multiple critical vulnerabilities fixed in Masa CMS 7.6.5 also affected the 8.0.0-alpha.6 codebase.
+
+#### What is fixed ?
+{: .no_toc }
+
+* The vulnerabilities fixed in 7.6.5 have been merged into the 8.0 alpha line.
+
+#### What versions are affected?
+{: .no_toc }
+
+Masa CMS 8.0.0-alpha.6 is affected.
+
+#### What should you upgrade ?
+{: .no_toc }
+
+* If you're evaluating Masa CMS 8.0.0-alpha.6, you should upgrade to 8.0.0-alpha.7.
+
+## What's Changed
+{: .no_toc }
+
+* Unauthenticated Reflected Cross-Site Scripting
+
+**Full Changelog**: [8.0.0-alpha.6...8.0.0-alpha.7](https://github.com/MasaCMS/MasaCMS/compare/8.0.0-alpha.6...8.0.0-alpha.7)
+
+
+## 7.6.5
+
+## Security Vulnerability Fix
+{: .no_toc }
+
+### What was the issue ?
+{: .no_toc }
+
+We've been informed about a moderate vulnerabilities in Masa CMS.
+
+### What is fixed ?
+{: .no_toc }
+
+* The mentioned vulnerability have been fixed.
+
+### What versions are affected?
+{: .no_toc }
+
+Masa CMS versions 7.2, 7.3, 7.4, 7.5 and 7.6 are affected.
+
+### What should you upgrade ?
+{: .no_toc }
+
+* If you’re on Masa CMS 7.6, you should update to version 7.6.5 immediately. This can be done by using the “Update Masa CMS Core” option in the menu of the Masa CMS Administrator or by applying a manual update.
+* If you’re on Masa CMS 7.5, you should update to version 7.5.10 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.4, you should update to version 7.4.17 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.3, you should update to version 7.3.22 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.2, you should update to version 7.2.17 immediately. This can be done by applying a manual update.
+
+If an immediate upgrade is not possible, review the workarounds in the security advisories.
+
+## What's Changed
+{: .no_toc }
+
+* Unauthenticated Reflected Cross-Site Scripting
+
+**Full Changelog**: [7.6.4...7.6.5](https://github.com/MasaCMS/MasaCMS/compare/7.6.4...7.6.5)
+
+
+## 7.5.10
+
+## Security Vulnerability Fix
+{: .no_toc }
+
+### What was the issue ?
+{: .no_toc }
+
+We've been informed about a moderate vulnerabilities in Masa CMS.
+
+### What is fixed ?
+{: .no_toc }
+
+* The mentioned vulnerability have been fixed.
+
+### What versions are affected?
+{: .no_toc }
+
+Masa CMS versions 7.2, 7.3, 7.4, 7.5 and 7.6 are affected.
+
+### What should you upgrade ?
+{: .no_toc }
+
+* If you’re on Masa CMS 7.6, you should update to version 7.6.5 immediately. This can be done by using the “Update Masa CMS Core” option in the menu of the Masa CMS Administrator or by applying a manual update.
+* If you’re on Masa CMS 7.5, you should update to version 7.5.10 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.4, you should update to version 7.4.17 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.3, you should update to version 7.3.22 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.2, you should update to version 7.2.17 immediately. This can be done by applying a manual update.
+
+If an immediate upgrade is not possible, review the workarounds in the security advisories.
+
+## What's Changed
+{: .no_toc }
+
+* Unauthenticated Reflected Cross-Site Scripting
+
+**Full Changelog**: [7.5.9...7.5.10](https://github.com/MasaCMS/MasaCMS/compare/7.5.9...7.5.10)
+
+
+## 7.4.17
+
+## Security Vulnerability Fix
+{: .no_toc }
+
+### What was the issue ?
+{: .no_toc }
+
+We've been informed about a moderate vulnerabilities in Masa CMS.
+
+### What is fixed ?
+{: .no_toc }
+
+* The mentioned vulnerability have been fixed.
+
+### What versions are affected?
+{: .no_toc }
+
+Masa CMS versions 7.2, 7.3, 7.4, 7.5 and 7.6 are affected.
+
+### What should you upgrade ?
+{: .no_toc }
+
+* If you’re on Masa CMS 7.6, you should update to version 7.6.5 immediately. This can be done by using the “Update Masa CMS Core” option in the menu of the Masa CMS Administrator or by applying a manual update.
+* If you’re on Masa CMS 7.5, you should update to version 7.5.10 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.4, you should update to version 7.4.17 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.3, you should update to version 7.3.22 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.2, you should update to version 7.2.17 immediately. This can be done by applying a manual update.
+
+If an immediate upgrade is not possible, review the workarounds in the security advisories.
+
+## What's Changed
+{: .no_toc }
+
+* Unauthenticated Reflected Cross-Site Scripting
+
+**Full Changelog**: [7.4.16...7.4.17](https://github.com/MasaCMS/MasaCMS/compare/7.4.16...7.4.17)
+
+
+## 7.3.22
+
+## Security Vulnerability Fix
+{: .no_toc }
+
+### What was the issue ?
+{: .no_toc }
+
+We've been informed about a moderate vulnerabilities in Masa CMS.
+
+### What is fixed ?
+{: .no_toc }
+
+* The mentioned vulnerability have been fixed.
+
+### What versions are affected?
+{: .no_toc }
+
+Masa CMS versions 7.2, 7.3, 7.4, 7.5 and 7.6 are affected.
+
+### What should you upgrade ?
+{: .no_toc }
+
+* If you’re on Masa CMS 7.6, you should update to version 7.6.5 immediately. This can be done by using the “Update Masa CMS Core” option in the menu of the Masa CMS Administrator or by applying a manual update.
+* If you’re on Masa CMS 7.5, you should update to version 7.5.10 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.4, you should update to version 7.4.17 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.3, you should update to version 7.3.22 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.2, you should update to version 7.2.17 immediately. This can be done by applying a manual update.
+
+If an immediate upgrade is not possible, review the workarounds in the security advisories.
+
+## What's Changed
+{: .no_toc }
+
+* Unauthenticated Reflected Cross-Site Scripting
+
+**Full Changelog**: [7.3.21...7.3.22](https://github.com/MasaCMS/MasaCMS/compare/7.3.21...7.3.22)
+
+
+## 7.2.17
+
+## Security Vulnerability Fix
+{: .no_toc }
+
+### What was the issue ?
+{: .no_toc }
+
+We've been informed about a moderate vulnerabilities in Masa CMS.
+
+### What is fixed ?
+{: .no_toc }
+
+* The mentioned vulnerability have been fixed.
+
+### What versions are affected?
+{: .no_toc }
+
+Masa CMS versions 7.2, 7.3, 7.4, 7.5 and 7.6 are affected.
+
+### What should you upgrade ?
+{: .no_toc }
+
+* If you’re on Masa CMS 7.6, you should update to version 7.6.5 immediately. This can be done by using the “Update Masa CMS Core” option in the menu of the Masa CMS Administrator or by applying a manual update.
+* If you’re on Masa CMS 7.5, you should update to version 7.5.10 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.4, you should update to version 7.4.17 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.3, you should update to version 7.3.22 immediately. This can be done by applying a manual update.
+* If you’re on Masa CMS 7.2, you should update to version 7.2.17 immediately. This can be done by applying a manual update.
+
+If an immediate upgrade is not possible, review the workarounds in the security advisories.
+
+## What's Changed
+{: .no_toc }
+
+* Unauthenticated Reflected Cross-Site Scripting
+
+**Full Changelog**: [7.2.16...7.2.17](https://github.com/MasaCMS/MasaCMS/compare/7.2.16...7.2.17)
+
 
 ## 8.0.0-alpha.6
 
