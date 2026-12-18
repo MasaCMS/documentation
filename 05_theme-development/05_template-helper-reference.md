@@ -50,12 +50,19 @@ See [Display regions](/theme-development/templates/#display-regions).
 
 ## dspObject
 
-Outputs one module directly from the template, without an editor placing it. Use this for modules that must appear on every page, such as a search form in the header.
+Outputs one module directly from the template, without an editor placing it.
 
-```cfm
-#m.dspObject(object='component', objectid='Footer address')#
-#m.dspObject(object='form', objectid='Contact')#
-```
+{: .important }
+> Using `m.dspObject()` directly in a template is possible and fine, but keep in mind that it creates a tight coupling between the template and the component, form or collection. The template only works if that content exists, and when you use an ID it is hard to see which content is meant.
+>
+> A more flexible approach is to add a display region with [`m.dspObjects()`](#dspobjects). Editors can then place and configure modules, such as components, in that region with Inline Edit in Masa CMS, without changing the template.
+>
+> **Example:** two modules that are placed directly in a template.
+>
+> ```cfm
+> #m.dspObject(object='component', objectid='Footer address')#
+> #m.dspObject(object='form', objectid='Contact')#
+> ```
 
 | Argument | Default | Description |
 | --- | --- | --- |

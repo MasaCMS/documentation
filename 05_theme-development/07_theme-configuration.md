@@ -117,3 +117,6 @@ The fields and their options are the same as in the Class Extension Manager in t
 
 {: .note }
 Removing an extension from `config.xml.cfm` doesn't remove it from the site. Remove it in the Class Extension Manager.
+
+{: .important }
+The extensions are only added when Masa CMS reloads. After you add or change an extension in `config.xml.cfm`, reload the application, or the new fields don't appear in the content edit screen.
