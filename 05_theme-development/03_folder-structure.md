@@ -69,6 +69,8 @@ Use the Masa scope to build paths, so that your theme works in every location:
 | `m.siteConfig('themeIncludePath')` | The CFML include path of the theme folder | `<cfinclude>` of theme files from outside the `templates/` folder |
 | `m.siteConfig('assetPath')` | The URL of the site folder | Files that belong to the site, not the theme |
 
+**Example:** a layout template that links a stylesheet and an image from the theme folder. The file names are examples, use the names of your own files:
+
 ```cfm
 <cfoutput>
 <link rel="stylesheet" href="#m.siteConfig('themeAssetPath')#/assets/css/styles.css">
