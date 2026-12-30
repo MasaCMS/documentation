@@ -15,6 +15,170 @@ permalink: /release-notes/
 - TOC
 {:toc}
 
+## 8.0.0-beta.1
+
+{: .warning }
+This is the first beta of Masa CMS 8. It is meant for testing and is not intended for production use.
+
+These notes describe all changes compared to Masa CMS 7.6. If you tested an alpha, go to [Changes since alpha.7](#changes-since-alpha7).
+
+### Highlights
+{: .no_toc }
+
+- **New engines:** support for BoxLang, Lucee 7.1, Lucee 8.0 and Adobe ColdFusion 2025.
+- **Stronger password storage:** all passwords are stored with BCrypt, with a higher work factor.
+- **New "remember me" login:** the old cookie is replaced by tokens that expire and are stored hashed.
+- **File storage service:** file handling now goes through one service, which can be replaced by a custom storage backend.
+- **Removal of deprecated features:** Razuna, legacy sessions and the built-in S3 storage are gone.
+
+### Requirements
+{: .no_toc }
+
+| | Supported versions |
+| --- | --- |
+| Adobe ColdFusion | 2023, 2025 |
+| Lucee | 6.2, 7.1, 8.0 |
+| BoxLang | 1.20 |
+
+Adobe ColdFusion 2021 and earlier, and Lucee 5.4 and earlier, are no longer supported. Upgrade your engine before you upgrade Masa CMS.
+
+### Breaking changes
+{: .no_toc }
+
+#### For site owners
+{: .no_toc }
+
+**Users with a non-BCrypt password can no longer log in.** Masa CMS 7.6 still accepted older password hashes, and converted them at login unless BCrypt was disabled. Version 8 only accepts BCrypt. This query lists the affected users:
+
+```sql
+SELECT username, siteid
+FROM tusers
+WHERE type = 2
+  AND inactive = 0
+  AND password NOT LIKE '$2%'
+```
+
+These users can log in once on 7.6 before the upgrade, provided BCrypt is enabled there, or reset their password afterwards. Make sure at least one administrator has a BCrypt password before you upgrade.
+
+**S3 storage is no longer part of the core.** With `fileStore=s3`, Masa CMS 8 logs a warning and uses the local file system. It does not move or read your existing files on S3. Do not upgrade a site that uses S3 until you have moved the files to local storage or have a custom storage backend. The `s3Acl` setting is also removed.
+
+**The Razuna integration is removed.** The upgrade also drops the `trazunasettings` table.
+
+**Users with a "remember me" cookie have to log in again.** New tokens are valid for 30 days, and changing a password invalidates all of a user's tokens.
+
+**The default hash algorithm is now SHA-256.** This affects sites that do not set `defaulthashalgorithm` in `settings.ini.cfm`. Imported RSS items are recognised by such a hash, so items imported earlier can be imported again. To avoid this, set `defaulthashalgorithm=CFMX_COMPAT` before the upgrade.
+
+**These settings no longer have any effect** and can be removed from `settings.ini.cfm`:
+
+- `encryptPasswords`
+- `bCryptPasswords`
+- `javaEnabled`
+- `useLegacySessions`
+- `s3Acl`
+
+**Unsupported locales can no longer be selected** in the site settings. A site that already uses one keeps it, marked as not supported.
+
+**The Docker setup files in `core/docker` are removed.**
+
+#### For developers
+{: .no_toc }
+
+Check your themes, modules and plugins for the following:
+
+| Change | What to do |
+| --- | --- |
+| `getQueryService()` is removed | Use `queryExecute()` with `getQueryAttrs()` |
+| `getHTTPService()` now takes `url`, `method`, `charset` and `binary`, runs the request and returns the `cfhttp` result | Replace calls to `setURL()`, `send()` and `getPrefix()` |
+| `getS3()` and `renderS3()` are removed | Use the `fileStorageService` bean |
+| `getRazunaSettings()` and the `razunaSettings` bean are removed | Remove the calls |
+| `getEncryptPasswords()`, `setEncryptPasswords()` and `setCompiler()` are removed from `configBean` | Remove the calls. `getCompiler()` still works and can now return `BoxLang` |
+| `$.static()` is removed | Load your CSS and JavaScript directly |
+
+### Other changes
+{: .no_toc }
+
+#### Security
+{: .no_toc }
+
+- Includes all security fixes up to and including 7.6.5.
+- The BCrypt work factor (`BCryptLogRounds`) goes from 10 to 12.
+- The generation of CSRF tokens is hardened.
+
+#### File storage
+{: .no_toc }
+
+- The new `fileStorageService` bean handles user files and uses local storage by default. Developers can implement `IUserAssetStorageService` to add their own backend. See [Writing a storage service](/customizing-extending-masa/file-storage/writing-a-storage-service/).
+- Sites that share a file pool now serve their assets and cached images correctly.
+- Image size names are handled in lowercase everywhere, which fixes missing images on case-sensitive file systems.
+
+#### Fixes
+{: .no_toc }
+
+- The file browser and CKEditor uploads work on Adobe ColdFusion.
+- Bundles can be restored on Adobe ColdFusion, and include plugin files and nested themes again.
+- Multi-page forms show an error message when the API returns an error.
+- reCAPTCHA and the login providers for Azure AD, Facebook, GitHub and Google work on Adobe ColdFusion.
+- Plugin mappings are refreshed on Lucee.
+
+#### Development
+{: .no_toc }
+
+- An example nginx configuration is included (`nginx.conf.txt`).
+- TestBox is upgraded to 7.2.2, and there are many new tests.
+
+### Changes since alpha.7
+{: .no_toc }
+
+- OAuth tokens for the REST API work on Adobe ColdFusion 2023 and 2025. They are now hashed with the default hash algorithm, and the token column in the database is wider.
+- A race condition while loading beans is fixed. It could cause the error `Element PERSISTENT is undefined in PROP`.
+- The table `tcontentpublicsubmissionapprovals` gets its missing primary key on SQL Server and PostgreSQL. Duplicate rows and rows without a site are cleaned up first.
+- An unused archive, `vue-easycm-master.zip`, is removed from the file browser module.
+
+### Upgrading
+{: .no_toc }
+
+Test the upgrade on a copy of your site and database. The upgrade changes the database, so going back to 7.6 means restoring a backup.
+
+1. Upgrade to 7.6.5 first.
+2. Check the breaking changes above, and the passwords in particular.
+3. Make a backup of the files and the database.
+4. Upgrade your CFML engine if needed.
+5. Replace the `admin` and `core` folders, `Application.cfc` and `index.cfm` with the versions from this release. Remove the old folders first, so that no deleted files stay behind. Keep your own `config`, `modules`, `plugins`, `sites` and `themes` folders.
+6. Restart the CFML engine and open `/?appreload&applydbupdates` on your site. The database is only updated when you add `applydbupdates`. If you changed `appreloadkey` in your settings, use that value instead of `appreload`.
+
+Alpha installations can be upgraded in the same way.
+
+### Known issues
+{: .no_toc }
+
+- **Do not use "Update Core Files" in the admin.** If this button is enabled on your site, it downloads the `main` branch by default, which would replace the beta with 7.6.
+- **BoxLang:** the setup cannot create the database. Create an empty database and the datasource before you start the setup.
+
+### Feedback
+{: .no_toc }
+
+We would especially like to hear from you if you:
+
+- upgrade a copy of an existing 7.6 site
+- run Masa CMS on BoxLang, Lucee 7.1, Lucee 8.0 or Adobe ColdFusion 2025
+- use your own plugins, modules or themes
+
+Please report problems on [GitHub](https://github.com/MasaCMS/MasaCMS/issues), and mention your CFML engine and database with their versions. Do not report security issues there. Follow the [security policy](https://github.com/MasaCMS/MasaCMS/security/policy) instead.
+
+### Contributors
+{: .no_toc }
+
+Thank you to [@guustnieuwenhuis](https://github.com/guustnieuwenhuis), [@jeroenweareorangeeu](https://github.com/jeroenweareorangeeu), [@mattlevine](https://github.com/mattlevine), [@plimpens](https://github.com/plimpens) and [@jindalvinay](https://github.com/jindalvinay).
+
+* [@jindalvinay](https://github.com/jindalvinay) made their first contribution in [#536](https://github.com/MasaCMS/MasaCMS/pull/536)
+
+### Full changelog
+{: .no_toc }
+
+- [All changes since 7.6.5](https://github.com/MasaCMS/MasaCMS/compare/7.6.5...8.0.0-beta.1)
+- [Changes since 8.0.0-alpha.7](https://github.com/MasaCMS/MasaCMS/compare/8.0.0-alpha.7...8.0.0-beta.1)
+
+
 ## 8.0.0-alpha.7
 
 {: .warning }
